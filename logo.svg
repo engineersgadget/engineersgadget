@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 800">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#111a33"/><stop offset="1" stop-color="#05070d"/></radialGradient>
+<g id="t" fill="none" stroke="#35d0ff" stroke-opacity=".6" stroke-width="7" stroke-linejoin="round">
+<polyline points="170,310 100,310 70,275"/><circle cx="70" cy="275" r="13"/>
+<polyline points="170,400 55,400"/><circle cx="55" cy="400" r="13"/>
+<polyline points="170,490 100,490 70,525"/><circle cx="70" cy="525" r="13"/></g></defs>
+<rect width="800" height="800" fill="url(#g)"/>
+<use xlink:href="#t"/><use xlink:href="#t" transform="rotate(90 400 400)"/>
+<use xlink:href="#t" transform="rotate(180 400 400)"/><use xlink:href="#t" transform="rotate(270 400 400)"/>
+<rect x="170" y="170" width="460" height="460" rx="88" fill="#ffd23f"/>
+<text x="400" y="408" text-anchor="middle" dominant-baseline="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-weight="800" font-size="290" fill="#0a0d14">EG</text>
+</svg>
